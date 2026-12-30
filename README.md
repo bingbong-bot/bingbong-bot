@@ -1,16 +1,13 @@
-## Hi there 👋
+# Jayden Membwange
 
-<!--
-**bingbong-bot/bingbong-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at George Mason University.
 
-Here are some ideas to get you started:
+**Languages:** Python, Java, C++, HTML/CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [Clock-In App](https://github.com/bingbong-bot/clock-in-app): JavaFX time clock with SQLite storage, bcrypt password hashing and webcam photo capture
+- [File Encryption System](https://github.com/bingbong-bot/java-file-encryption): JavaFX application with AES-256 encryption, Argon2 password hashing and role-based access
+- [BubbleDash Wash](https://bubbledashwash.com): website for a laundry pickup and delivery service
+
+**Contact:** jaydenmofoke@gmail.com
